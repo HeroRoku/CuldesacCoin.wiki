@@ -1,1 +1,1 @@
-![Database Schema](https://github.com/HeroRoku/AuthMe/blob/main/images/Untitled.png)
+![Database Schema](https://github.com/HeroRoku/AuthMe/blob/main/images/culdesac_database.png)
