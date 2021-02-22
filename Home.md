@@ -2,8 +2,8 @@ Welcome to the CuldesacCoin
 
 # [Feature List](https://github.com/HeroRoku/AuthMe/wiki/Feature-List)
 * Dashboard + Portfolio
-* Asset/Stock Detail
+* Coin Detail
 * Watchlist
-* Asset/Stock Search
+* Coin Search
 
 # [Database Schema](https://github.com/HeroRoku/AuthMe/wiki/Database-Schema)
