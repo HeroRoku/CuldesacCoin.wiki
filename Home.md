@@ -6,4 +6,4 @@ Welcome to the CuldesacCoin
 * Watchlist
 * Asset/Stock Search
 
-#[Database Schema](https://github.com/HeroRoku/AuthMe/wiki/Database-Schema)
+# [Database Schema](https://github.com/HeroRoku/AuthMe/wiki/Database-Schema)
