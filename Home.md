@@ -7,3 +7,4 @@ Welcome to the CuldesacCoin
 * Coin Search
 
 # [Database Schema](https://github.com/HeroRoku/AuthMe/wiki/Database-Schema)
+* Schema for Postgres
