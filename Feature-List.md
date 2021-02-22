@@ -1,8 +1,8 @@
 * Dashboard + Portfolio
 <br> - Profile Page displaying personal assets of a user
-* Asset/Stock Detail
+* Coin Detail
 <br> - Information About Single Asset (Name, Price, Symbol, Volume, Historical Price)
 * Watchlist
 <br> - Curated list of assets (Name, Symbol, Price)
-* Asset/Stock Search
+* Coin Search
 <br> - Search via name or symbol 
